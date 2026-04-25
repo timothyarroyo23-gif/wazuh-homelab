@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # 🛡️ Wazuh Homelab — My First SIEM Setup
 
 So I finally did it. I built my own security monitoring lab and honestly it was one of the coolest things I've done in a while. If you've ever wanted to know what's happening on your network, who's trying to get in, and what vulnerabilities exist on your machines — this is the project for you.
@@ -260,3 +261,6 @@ wazuh-homelab/
 Drop a star on the repo — it helps other people find it. And if you run into issues I didn't cover, open an issue and I'll help you out.
 
 Happy hacking. 🎯
+=======
+# wazuh-homelab
+>>>>>>> 4e6e078fa2b0c2c08a9e5ab8c5c37292c3460eef
